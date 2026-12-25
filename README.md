@@ -1,5 +1,7 @@
 # The Schneider non-convexity index of Minkowski sums on the line
 
+Zenodo: [doi:10.5281/zenodo.24567944](https://doi.org/10.5281/zenodo.24567944) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 The Schneider non-convexity index of a compact set A is the least λ ≥ 0 for which A + λ conv A is convex. For compact sets A_1, ..., A_k on the line with prescribed indices c_1 ≤ ... ≤ c_k, the index of A_1 + ... + A_k is at least (1 - B)_+ / (2^k - 1 + B), where B = Σ_i 2^(k-i) (1 - c_i)/(1 + c_i). M. Meyer (Measuring the convexity of compact sumsets with the Schneider non-convexity index, arXiv:2405.00221, Problem 2.2 and Proposition 2.1) constructed sets attaining this value and proved the bound for k = 2 (J. Inequal. Appl. 2025, Paper No. 103). The bound for every k answers his question on the minimal index of a k-fold sum on the line. As a consequence, the least number of compact subsets of the line with common index c < 1 whose sum is convex is 1 + ⌈log2(1/(1 - c))⌉.
