@@ -8,7 +8,7 @@ The Schneider non-convexity index of a compact set A is the least λ ≥ 0 for w
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf`: the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24568354)): the paper.
 - `code/check_line_sums.py`: in exact rational arithmetic, checks the inequality on random finite unions of intervals with k = 2, 3, 4 (generic unions, and two-cluster sets whose index is close to 1, for which the bound is mostly positive), checks that Meyer's sets attain it for every sorted index vector on the grid {0, 1/8, ..., 1} with k ≤ 4, and checks 12,000 two-piece families with the same indices at other gap positions and scales. Run `python3 check_line_sums.py`; standard library only, under a minute.
 - `check_output.txt`: the output of that run.
 - `SHA256SUMS`: sha256 of each file above.
